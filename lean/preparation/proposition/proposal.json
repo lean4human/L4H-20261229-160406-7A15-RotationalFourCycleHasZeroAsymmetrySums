@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "set the forward distance to 2 and the backward distance to 1",
+      "id": "forward",
+      "lean_fragment": "if y.val = (x.val + 1) % 4 then 2 else 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Zero on the diagonal",
+      "id": "diag",
+      "lean_fragment": "if x = y then 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The space is not symmetric",
+      "id": "asymmetry",
+      "lean_fragment": "∃ x y, exampleThreeTwoDistance x y ≠ exampleThreeTwoDistance y x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "has penchant identically zero at every point",
+      "id": "rows",
+      "lean_fragment": "(∑ y : Fin 4, (exampleThreeTwoDistance x y - exampleThreeTwoDistance y x)) = 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c9974ec0a8b06ead3eecefc74b8db372571b0539",
+  "reading": {
+    "en": {
+      "contribution": "On a four-vertex directed cycle, put distance two on the four forward pairs, one on their reverses and on the two diagonals in both directions, and zero on the diagonal of the distance matrix. This is a nonsymmetric separated quasi-metric with zero pointwise asymmetry sums.",
+      "credit": "The assertion and source notation are from Yaé U. Gaba in the cited edition.",
+      "motivation": "This checks the exact asymmetric source example used to refute the converse to the metric implication.",
+      "statement": "On a four-vertex directed cycle, put distance two on the four forward pairs, one on their reverses and on the two diagonals in both directions, and zero on the diagonal of the distance matrix. This is a nonsymmetric separated quasi-metric with zero pointwise asymmetry sums.",
+      "title": "Zero asymmetry sums on the specified directed four-cycle"
+    },
+    "zh": {
+      "contribution": "在四点有向环上，顺向的四对距离为二，逆向各为一，两条对角线的双向距离各为一，自身距离为零。所得空间是非对称 T₀ 拟度量，每点的反对称差行和都是零。",
+      "credit": "命题和原始记号来自 Yaé U. Gaba 的固定版预印本。",
+      "motivation": "核验原文用于否定逆命题的特定四点非对称例子。",
+      "statement": "在四点有向环上，顺向的四对距离为二，逆向各为一，两条对角线的双向距离各为一，自身距离为零。所得空间是非对称 T₀ 拟度量，每点的反对称差行和都是零。",
+      "title": "指定有向四环的反对称差行和为零"
+    }
+  },
+  "repository": "lean4human/L4H-20261229-160406-7A15-RotationalFourCycleHasZeroAsymmetrySums",
+  "review_scope": {
+    "boundary_cases": "Repeated indices are allowed for the triangle inequality. Among distinct triples, every forward edge has two intermediate vertices giving equality. The two rotation classes are verified independently.",
+    "correspondence": {
+      "conclusion": "On a four-vertex directed cycle, put distance two on the four forward pairs, one on their reverses and on the two diagonals in both directions, and zero on the diagonal of the distance matrix. This is a nonsymmetric separated quasi-metric with zero pointwise asymmetry sums.",
+      "correspondence": "The distance is represented by a real-valued function with the exact diagonal, triangle and separation constraints when required. Summing over all points has the same value as removing the current point because its self difference is zero.",
+      "definitions": "Fin 4 represents the four points in the stated cyclic order. The modulo successor singles out the four forward pairs. Both opposite pairs have equal distances in both directions.",
+      "hypotheses": "The vertices are listed in cyclic order. The directed successor distance is two, every other distinct-pair distance is one, and self-distance is zero.",
+      "reviewer": "site-review-PY8dpCzVnCLFB53N7cgecQkdokSBR8qLe-IJ5SnWVX4",
+      "scope": "This point uses only the named claim inside Section 3 and retains the exact finite domain.",
+      "source_statement": "On a four-vertex directed cycle, put distance two on the four forward pairs, one on their reverses and on the two diagonals in both directions, and zero on the diagonal of the distance matrix. This is a nonsymmetric separated quasi-metric with zero pointwise asymmetry sums."
+    },
+    "dependencies": "Lean 4 with the pinned Mathlib real-number, finite-sum and finite-type definitions.",
+    "domains": "The vertices are listed in cyclic order. The directed successor distance is two, every other distinct-pair distance is one, and self-distance is zero.",
+    "nonvacuity": "The finite domains include ordinary metrics and the explicitly stated finite quasi-metrics. The definitions do not force symmetry unless it is an explicit hypothesis or the assertion being tested.",
+    "preparer": "site-publication-c9974ec0a8b06ead3eecefc74b8db372571b0539",
+    "reviewer": "site-review-PY8dpCzVnCLFB53N7cgecQkdokSBR8qLe-IJ5SnWVX4",
+    "source_sha256": "0e38b8392024a1e963034fa9eec83d0e31b52e3dfac149f1de6d9baf3634af8f",
+    "target_digest": "426663a03e23a9d9d5f50c3ee36520f706a25d1545792fa77f4d355dce006d72"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Yaé U. Gaba"
+    ],
+    "locator": "Section 3, page 6, Example 3.2",
+    "path": "README.md",
+    "prior_credit": "Yaé U. Gaba states this claim in the first arXiv edition.",
+    "revision": "c9974ec0a8b06ead3eecefc74b8db372571b0539",
+    "sha256": "0e38b8392024a1e963034fa9eec83d0e31b52e3dfac149f1de6d9baf3634af8f"
+  },
+  "source_digest": "0e38b8392024a1e963034fa9eec83d0e31b52e3dfac149f1de6d9baf3634af8f",
+  "sources": {
+    "README.md": {
+      "sha256": "0e38b8392024a1e963034fa9eec83d0e31b52e3dfac149f1de6d9baf3634af8f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef exampleThreeTwoDistance (x y : Fin 4) : ℝ :=\n  if x = y then 0 else if y.val = (x.val + 1) % 4 then 2 else 1\n\ndef wishpool_target_prop : Prop :=\n  (∀ x y, 0 ≤ exampleThreeTwoDistance x y) ∧\n  (∀ x, exampleThreeTwoDistance x x = 0) ∧\n  (∀ x y z, exampleThreeTwoDistance x z ≤\n    exampleThreeTwoDistance x y + exampleThreeTwoDistance y z) ∧\n  (∀ x y, exampleThreeTwoDistance x y = 0 →\n    exampleThreeTwoDistance y x = 0 → x = y) ∧\n  (∀ x, (∑ y : Fin 4, (exampleThreeTwoDistance x y - exampleThreeTwoDistance y x)) = 0) ∧\n  (∃ x y, exampleThreeTwoDistance x y ≠ exampleThreeTwoDistance y x)\n",
+    "state": "preparing",
+    "target_digest": "426663a03e23a9d9d5f50c3ee36520f706a25d1545792fa77f4d355dce006d72"
+  },
+  "target_id": "proposition"
+}
