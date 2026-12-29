@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261229-160406-7A15-RotationalFourCycleHasZeroAsymmetrySums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "426663a03e23a9d9d5f50c3ee36520f706a25d1545792fa77f4d355dce006d72",
+      "source": {
+        "revision": "c9974ec0a8b06ead3eecefc74b8db372571b0539",
+        "path": "README.md",
+        "sha256": "0e38b8392024a1e963034fa9eec83d0e31b52e3dfac149f1de6d9baf3634af8f",
+        "authors": [
+          "Yaé U. Gaba"
+        ],
+        "locator": "Section 3, page 6, Example 3.2",
+        "prior_credit": "Yaé U. Gaba states this claim in the first arXiv edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "On a four-vertex directed cycle, put distance two on the four forward pairs, one on their reverses and on the two diagonals in both directions, and zero on the diagonal of the distance matrix. This is a nonsymmetric separated quasi-metric with zero pointwise asymmetry sums.",
+          "title": "Zero asymmetry sums on the specified directed four-cycle",
+          "value": "This checks the exact asymmetric source example used to refute the converse to the metric implication."
+        },
+        "zh": {
+          "statement": "在四点有向环上，顺向的四对距离为二，逆向各为一，两条对角线的双向距离各为一，自身距离为零。所得空间是非对称 T₀ 拟度量，每点的反对称差行和都是零。",
+          "title": "指定有向四环的反对称差行和为零",
+          "value": "核验原文用于否定逆命题的特定四点非对称例子。"
+        }
+      }
+    }
+  }
 }
