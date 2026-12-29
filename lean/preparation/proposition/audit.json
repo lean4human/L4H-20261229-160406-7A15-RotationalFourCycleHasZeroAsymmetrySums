@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "If the intermediate vertex equals an endpoint, the triangle inequality is equality. For distinct triples both legs are at least one and the direct distance is at most two.",
+      "clause": "forward",
+      "conclusion": "The six conjuncts give the nonnegative distance, zero diagonal, triangle inequality, separation, all zero row sums and an asymmetric pair.",
+      "definitions": "The successor is computed modulo four, so the wraparound pair 3 to 0 has distance two. Every other different ordered pair has distance one.",
+      "dependencies": "Definition 2.1 omits the diagonal, which contributes zero in the assigned finite sum. Each row has exactly one incoming and one outgoing two.",
+      "hypotheses": "The statement fixes the whole matrix by construction. It requires no additional metric or triangle hypothesis on the finite type.",
+      "nonvacuity": "The actual matrix has forward 0 to 1 distance two, reverse distance one, and offset zero in both sums at vertex 0.",
+      "quantifiers": "Vertices range over Fin four. The checks for nonnegativity, separation, triangle and row sums range over all relevant indices.",
+      "scope_and_credit": "Example 3.2 on page 6 specifies this exact four-cycle. The replay checked the finite matrix without changing any of its distances.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the intermediate vertex equals an endpoint, the triangle inequality is equality. For distinct triples both legs are at least one and the direct distance is at most two.",
+      "clause": "diag",
+      "conclusion": "Every self-distance is zero by the first if branch, before the successor test is evaluated.",
+      "definitions": "The successor is computed modulo four, so the wraparound pair 3 to 0 has distance two. Every other different ordered pair has distance one.",
+      "dependencies": "Definition 2.1 omits the diagonal, which contributes zero in the assigned finite sum. Each row has exactly one incoming and one outgoing two.",
+      "hypotheses": "The statement fixes the whole matrix by construction. It requires no additional metric or triangle hypothesis on the finite type.",
+      "nonvacuity": "The actual matrix has forward 0 to 1 distance two, reverse distance one, and offset zero in both sums at vertex 0.",
+      "quantifiers": "Vertices range over Fin four. The checks for nonnegativity, separation, triangle and row sums range over all relevant indices.",
+      "scope_and_credit": "Example 3.2 on page 6 specifies this exact four-cycle. The replay checked the finite matrix without changing any of its distances.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the intermediate vertex equals an endpoint, the triangle inequality is equality. For distinct triples both legs are at least one and the direct distance is at most two.",
+      "clause": "asymmetry",
+      "conclusion": "The fixed pair 0 and 1 witnesses nonsymmetry with directed distances two and one.",
+      "definitions": "The successor is computed modulo four, so the wraparound pair 3 to 0 has distance two. Every other different ordered pair has distance one.",
+      "dependencies": "Definition 2.1 omits the diagonal, which contributes zero in the assigned finite sum. Each row has exactly one incoming and one outgoing two.",
+      "hypotheses": "The statement fixes the whole matrix by construction. It requires no additional metric or triangle hypothesis on the finite type.",
+      "nonvacuity": "The actual matrix has forward 0 to 1 distance two, reverse distance one, and offset zero in both sums at vertex 0.",
+      "quantifiers": "Vertices range over Fin four. The checks for nonnegativity, separation, triangle and row sums range over all relevant indices.",
+      "scope_and_credit": "Example 3.2 on page 6 specifies this exact four-cycle. The replay checked the finite matrix without changing any of its distances.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the intermediate vertex equals an endpoint, the triangle inequality is equality. For distinct triples both legs are at least one and the direct distance is at most two.",
+      "clause": "rows",
+      "conclusion": "At each vertex the outgoing forward excess one cancels the incoming forward deficit one. Both remaining differences are zero.",
+      "definitions": "The successor is computed modulo four, so the wraparound pair 3 to 0 has distance two. Every other different ordered pair has distance one.",
+      "dependencies": "Definition 2.1 omits the diagonal, which contributes zero in the assigned finite sum. Each row has exactly one incoming and one outgoing two.",
+      "hypotheses": "The statement fixes the whole matrix by construction. It requires no additional metric or triangle hypothesis on the finite type.",
+      "nonvacuity": "The actual matrix has forward 0 to 1 distance two, reverse distance one, and offset zero in both sums at vertex 0.",
+      "quantifiers": "Vertices range over Fin four. The checks for nonnegativity, separation, triangle and row sums range over all relevant indices.",
+      "scope_and_credit": "Example 3.2 on page 6 specifies this exact four-cycle. The replay checked the finite matrix without changing any of its distances.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "31bc9101fcbe96da50c9fb938d12bd1311d9d05781b0b6add312999aa0886f0b",
+  "repository": "lean4human/L4H-20261229-160406-7A15-RotationalFourCycleHasZeroAsymmetrySums",
+  "reviewer_operation": "site-review-PY8dpCzVnCLFB53N7cgecQkdokSBR8qLe-IJ5SnWVX4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The four extracted fragments identify the successor rule, diagonal, non-symmetry and row sums of the exact four-point object. The remaining conjuncts verify positivity, separation and the universally quantified triangle inequality for that same matrix. Both directions of every ordered pair are fixed.",
+  "source_digest": "0e38b8392024a1e963034fa9eec83d0e31b52e3dfac149f1de6d9baf3634af8f",
+  "target_id": "proposition"
+}
