@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "426663a03e23a9d9d5f50c3ee36520f706a25d1545792fa77f4d355dce006d72",
-      "source": {
-        "revision": "c9974ec0a8b06ead3eecefc74b8db372571b0539",
-        "path": "README.md",
-        "sha256": "0e38b8392024a1e963034fa9eec83d0e31b52e3dfac149f1de6d9baf3634af8f",
-        "authors": [
-          "Yaé U. Gaba"
-        ],
-        "locator": "Section 3, page 6, Example 3.2",
-        "prior_credit": "Yaé U. Gaba states this claim in the first arXiv edition."
-      },
       "reading": {
         "en": {
           "statement": "On a four-vertex directed cycle, put distance two on the four forward pairs, one on their reverses and on the two diagonals in both directions, and zero on the diagonal of the distance matrix. This is a nonsymmetric separated quasi-metric with zero pointwise asymmetry sums.",
@@ -35,7 +23,43 @@
           "title": "指定有向四环的反对称差行和为零",
           "value": "核验原文用于否定逆命题的特定四点非对称例子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Repeated indices are allowed for the triangle inequality. Among distinct triples, every forward edge has two intermediate vertices giving equality. The two rotation classes are verified independently.",
+        "correspondence": {
+          "conclusion": "On a four-vertex directed cycle, put distance two on the four forward pairs, one on their reverses and on the two diagonals in both directions, and zero on the diagonal of the distance matrix. This is a nonsymmetric separated quasi-metric with zero pointwise asymmetry sums.",
+          "correspondence": "The distance is represented by a real-valued function with the exact diagonal, triangle and separation constraints when required. Summing over all points has the same value as removing the current point because its self difference is zero.",
+          "definitions": "Fin 4 represents the four points in the stated cyclic order. The modulo successor singles out the four forward pairs. Both opposite pairs have equal distances in both directions.",
+          "hypotheses": "The vertices are listed in cyclic order. The directed successor distance is two, every other distinct-pair distance is one, and self-distance is zero.",
+          "reviewer": "site-review-PY8dpCzVnCLFB53N7cgecQkdokSBR8qLe-IJ5SnWVX4",
+          "scope": "This point uses only the named claim inside Section 3 and retains the exact finite domain.",
+          "source_statement": "On a four-vertex directed cycle, put distance two on the four forward pairs, one on their reverses and on the two diagonals in both directions, and zero on the diagonal of the distance matrix. This is a nonsymmetric separated quasi-metric with zero pointwise asymmetry sums."
+        },
+        "dependencies": "Lean 4 with the pinned Mathlib real-number, finite-sum and finite-type definitions.",
+        "domains": "The vertices are listed in cyclic order. The directed successor distance is two, every other distinct-pair distance is one, and self-distance is zero.",
+        "evidence": {
+          "audit_sha256": "8c2c5e83871a6aca1dfa84b0efba99a59b1f46860ff335e526597853043252d6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "31bc9101fcbe96da50c9fb938d12bd1311d9d05781b0b6add312999aa0886f0b"
+        },
+        "nonvacuity": "The finite domains include ordinary metrics and the explicitly stated finite quasi-metrics. The definitions do not force symmetry unless it is an explicit hypothesis or the assertion being tested.",
+        "preparer": "site-publication-c9974ec0a8b06ead3eecefc74b8db372571b0539",
+        "reviewer": "site-review-PY8dpCzVnCLFB53N7cgecQkdokSBR8qLe-IJ5SnWVX4",
+        "source_sha256": "0e38b8392024a1e963034fa9eec83d0e31b52e3dfac149f1de6d9baf3634af8f",
+        "target_digest": "426663a03e23a9d9d5f50c3ee36520f706a25d1545792fa77f4d355dce006d72"
+      },
+      "source": {
+        "authors": [
+          "Yaé U. Gaba"
+        ],
+        "locator": "Section 3, page 6, Example 3.2",
+        "path": "README.md",
+        "prior_credit": "Yaé U. Gaba states this claim in the first arXiv edition.",
+        "revision": "c9974ec0a8b06ead3eecefc74b8db372571b0539",
+        "sha256": "0e38b8392024a1e963034fa9eec83d0e31b52e3dfac149f1de6d9baf3634af8f"
+      },
+      "state": "ready",
+      "target_digest": "426663a03e23a9d9d5f50c3ee36520f706a25d1545792fa77f4d355dce006d72"
     }
   }
 }
